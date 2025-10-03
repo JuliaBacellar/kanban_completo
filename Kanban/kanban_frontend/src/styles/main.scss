@@ -305,6 +305,7 @@ body {
       background-color: $warning;
       color: $white;
       
+      
       &:hover {
         background-color: darken($warning, 10%);
       }
